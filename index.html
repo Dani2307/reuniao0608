@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTABITEC - Reunião Geral 06/08/2025</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --verde-agua: rgb(118, 171, 147);
+            --azul-marinho: rgb(24, 43, 74);
+            --verde-agua-light: rgba(118, 171, 147, 0.1);
+            --azul-marinho-light: rgba(24, 43, 74, 0.1);
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, var(--verde-agua-light), var(--azul-marinho-light));
+            min-height: 100vh;
+        }
+        
+        .gradient-bg-primary {
+            background: linear-gradient(135deg, var(--verde-agua), var(--azul-marinho));
+        }
+        
+        .gradient-bg-secondary {
+            background: linear-gradient(45deg, var(--verde-agua), rgba(118, 171, 147, 0.8));
+        }
+        
+        .card-shadow {
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .card-shadow:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+        
+        .text-verde-agua {
+            color: var(--verde-agua);
+        }
+        
+        .text-azul-marinho {
+            color: var(--azul-marinho);
+        }
+        
+        .bg-verde-agua {
+            background-color: var(--verde-agua);
+        }
+        
+        .bg-azul-marinho {
+            background-color: var(--azul-marinho);
+        }
+        
+        .border-verde-agua {
+            border-color: var(--verde-agua);
+        }
+        
+        .organograma-line {
+            position: relative;
+        }
+        
+        .organograma-line::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: -20px;
+            right: -20px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--verde-agua), var(--azul-marinho));
+        }
+        
+        .supervisor-processos {
+            position: relative;
+            background: linear-gradient(135deg, var(--verde-agua), var(--azul-marinho));
+            color: white;
+            border-radius: 50px;
+            padding: 15px 25px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .supervisor-processos::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 150px;
+            height: 150px;
+            border: 3px dashed var(--verde-agua);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            opacity: 0.3;
+        }
+        
+        .dept-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            border: 2px solid var(--verde-agua);
+            position: relative;
+        }
+        
+        .dept-card::before {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            width: 20px;
+            height: 20px;
+            background: var(--verde-agua);
+            border-radius: 50%;
+            transform: translateX(-50%);
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .card-shadow {
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="min-h-screen py-8">
+        <div class="max-w-6xl mx-auto px-4">
+            <!-- Header -->
+            <div class="gradient-bg-primary rounded-3xl p-8 mb-8 text-white card-shadow">
+                <div class="flex items-center justify-between flex-wrap gap-4">
+                    <div class="flex items-center gap-4">
+                        <img src="https://gensparkpublicblob.blob.core.windows.net/user-upload-image/7ffa4e74-dac6-43fe-b2f5-29bd70b169f6.png" alt="CONTABITEC Logo" class="h-16 w-auto">
+                        <div>
+                            <h1 class="text-3xl font-bold">CONTABITEC</h1>
+                            <p class="text-xl opacity-90">by Mallmann</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-lg font-semibold">Reunião Geral</p>
+                        <p class="text-2xl font-bold">06/08/2025</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Missão e Visão -->
+            <div class="grid md:grid-cols-2 gap-6 mb-8">
+                <div class="bg-white rounded-2xl p-6 card-shadow">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-bullseye text-2xl text-verde-agua mr-3"></i>
+                        <h2 class="text-2xl font-bold text-azul-marinho">Missão</h2>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        Prestar serviços contábeis com ética, transparência e comprometimento, promovendo uma comunicação clara e eficaz para construir relacionamentos de confiança com nossos clientes e parceiros, gerando valor e contribuindo para o desenvolvimento de negócios sólidos e responsáveis.
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 card-shadow">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-eye text-2xl text-azul-marinho mr-3"></i>
+                        <h2 class="text-2xl font-bold text-azul-marinho">Visão</h2>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        Ser reconhecida como uma empresa contábil de excelência, fornecendo soluções precisas e inovadoras, destacando-se pela seriedade, ética e transparência, promovendo a fidelização dos nossos clientes.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Objetivos Principais -->
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-azul-marinho text-center mb-6">Nossos Principais Objetivos</h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="gradient-bg-secondary rounded-2xl p-6 text-white card-shadow text-center">
+                        <i class="fas fa-star text-3xl mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">ENTREGAR VALOR REAL</h3>
+                        <p class="opacity-90">Para o cliente</p>
+                    </div>
+                    <div class="bg-azul-marinho rounded-2xl p-6 text-white card-shadow text-center">
+                        <i class="fas fa-trophy text-3xl mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">SER REFERÊNCIA</h3>
+                        <p class="opacity-90">Em contabilidade e tecnologia</p>
+                    </div>
+                    <div class="gradient-bg-secondary rounded-2xl p-6 text-white card-shadow text-center">
+                        <i class="fas fa-users text-3xl mb-4"></i>
+                        <h3 class="text-xl font-bold mb-2">AMBIENTE COLABORATIVO</h3>
+                        <p class="opacity-90">Leve, produtivo e colaborativo</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Valores -->
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-azul-marinho text-center mb-6">Nossos Valores</h2>
+                <div class="grid grid-cols-3 md:grid-cols-5 lg:grid-cols-9 gap-4">
+                    <div class="bg-white rounded-xl p-4 card-shadow text-center">
+                        <i class="fas fa-shield-alt text-2xl text-verde-agua mb-2"></i>
+                        <p class="font-semibold text-sm">Ética</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 card-shadow text-center">
+                        <i class="fas fa-lightbulb text-2xl text-azul-marinho mb-2"></i>
+                        <p class="font-semibold text-sm">Inovação</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 card-shadow text-center">
+                        <i class="fas fa-comments text-2xl text-verde-agua mb-2"></i>
+                        <p class="font-semibold text-sm">Comunicação</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 card-shadow text-center">
+                        <i class="fas fa-user-tie text-2xl text-azul-marinho mb-2"></i>
+                        <p class="font-semibold text-sm">Profissionalismo</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 card-shadow text-center">
+                        <i class="fas fa-certificate text-2xl text-verde-agua mb-2"></i>
+                        <p class="font-semibold text-sm">Seriedade</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 card-shadow text-center">
+                        <i class="fas fa-lock text-2xl text-azul-marinho mb-2"></i>
+                        <p class="font-semibold text-sm">Sigilo</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 card-shadow text-center">
+                        <i class="fas fa-handshake text-2xl text-verde-agua mb-2"></i>
+                        <p class="font-semibold text-sm">Colaboração</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 card-shadow text-center">
+                        <i class="fas fa-heart text-2xl text-azul-marinho mb-2"></i>
+                        <p class="font-semibold text-sm">Respeito</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-4 card-shadow text-center">
+                        <i class="fas fa-user-friends text-2xl text-verde-agua mb-2"></i>
+                        <p class="font-semibold text-sm">Foco no Cliente</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Estrutura Organizacional -->
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-azul-marinho text-center mb-8">Estrutura Organizacional</h2>
+                <div class="bg-white rounded-3xl p-8 card-shadow">
+                    <!-- CEO -->
+                    <div class="text-center mb-8">
+                        <div class="inline-block bg-azul-marinho text-white px-8 py-4 rounded-full font-bold text-lg">
+                            <i class="fas fa-crown mr-2"></i>CEO
+                        </div>
+                    </div>
+
+                    <!-- Diretor -->
+                    <div class="text-center mb-8">
+                        <div class="inline-block bg-verde-agua text-white px-6 py-3 rounded-full font-semibold">
+                            <i class="fas fa-user-tie mr-2"></i>Diretor(a)
+                        </div>
+                    </div>
+
+                    <!-- Coordenador -->
+                    <div class="text-center mb-12">
+                        <div class="inline-block bg-gray-600 text-white px-6 py-3 rounded-full font-semibold">
+                            <i class="fas fa-users-cog mr-2"></i>Coordenador(a)
+                        </div>
+                    </div>
+
+                    <!-- Supervisores e Supervisor de Processos -->
+                    <div class="relative">
+                        <!-- Supervisores dos Departamentos -->
+                        <div class="grid md:grid-cols-3 gap-8 mb-12">
+                            <div class="dept-card">
+                                <h4 class="font-bold text-azul-marinho mb-2">
+                                    <i class="fas fa-users mr-2"></i>Supervisor DP
+                                </h4>
+                                <div class="text-sm text-gray-600 space-y-1">
+                                    <div>Contador DP</div>
+                                    <div>Analista DP</div>
+                                    <div>Assistente DP</div>
+                                    <div>Auxiliar DP</div>
+                                    <div>Estagiário DP</div>
+                                </div>
+                            </div>
+
+                            <div class="dept-card">
+                                <h4 class="font-bold text-azul-marinho mb-2">
+                                    <i class="fas fa-calculator mr-2"></i>Supervisor Fiscal
+                                </h4>
+                                <div class="text-sm text-gray-600 space-y-1">
+                                    <div>Contador Fiscal</div>
+                                    <div>Analista Fiscal</div>
+                                    <div>Assistente Fiscal</div>
+                                    <div>Auxiliar Fiscal</div>
+                                    <div>Estagiário Fiscal</div>
+                                </div>
+                            </div>
+
+                            <div class="dept-card">
+                                <h4 class="font-bold text-azul-marinho mb-2">
+                                    <i class="fas fa-chart-bar mr-2"></i>Supervisor Contábil
+                                </h4>
+                                <div class="text-sm text-gray-600 space-y-1">
+                                    <div>Contador Contábil</div>
+                                    <div>Analista Contábil</div>
+                                    <div>Assistente Contábil</div>
+                                    <div>Auxiliar Contábil</div>
+                                    <div>Estagiário Contábil</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Supervisor de Processos - Central com Conexões -->
+                        <div class="text-center mb-8">
+                            <div class="supervisor-processos inline-block max-w-md mx-auto">
+                                <i class="fas fa-cogs text-2xl mb-2 block"></i>
+                                <h4 class="font-bold text-lg">Supervisor de Processos</h4>
+                                <p class="text-sm opacity-90 mt-2">
+                                    Corresponsável por processos, prazos e análises de desempenho de todos os setores
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Nota explicativa -->
+                        <div class="bg-gray-50 rounded-xl p-4 text-center">
+                            <p class="text-sm text-gray-600">
+                                <i class="fas fa-info-circle text-verde-agua mr-2"></i>
+                                <strong>Nota:</strong> Os Supervisores estão no mesmo nível hierárquico. O Supervisor de Processos é corresponsável pelas equipes no que tange a processos, prazos de entrega e formulação de análises de desempenho.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Equipe de Gestão -->
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-azul-marinho text-center mb-6">Equipe de Gestão</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-2xl p-6 card-shadow text-center border-l-4 border-azul-marinho">
+                        <i class="fas fa-crown text-3xl text-azul-marinho mb-3"></i>
+                        <h3 class="font-bold text-lg text-azul-marinho">CEO</h3>
+                        <p class="text-gray-700 font-semibold">Roberta Mallmann</p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-6 card-shadow text-center border-l-4 border-verde-agua">
+                        <i class="fas fa-user-tie text-3xl text-verde-agua mb-3"></i>
+                        <h3 class="font-bold text-lg text-azul-marinho">Direção</h3>
+                        <p class="text-gray-700 font-semibold">Marcia Cristiane Binsfeld Radons</p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-6 card-shadow text-center border-l-4 border-azul-marinho">
+                        <i class="fas fa-calculator text-3xl text-azul-marinho mb-3"></i>
+                        <h3 class="font-bold text-lg text-azul-marinho">Sup. Fiscal e Contábil</h3>
+                        <p class="text-gray-700 font-semibold">Elisa Tais Beck</p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-6 card-shadow text-center border-l-4 border-verde-agua">
+                        <i class="fas fa-users text-3xl text-verde-agua mb-3"></i>
+                        <h3 class="font-bold text-lg text-azul-marinho">Sup. Dept. Pessoal</h3>
+                        <p class="text-gray-700 font-semibold">Ana Caroline Marques de Andrades</p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-6 card-shadow text-center border-l-4 border-azul-marinho md:col-span-2 lg:col-span-1">
+                        <i class="fas fa-cogs text-3xl text-azul-marinho mb-3"></i>
+                        <h3 class="font-bold text-lg text-azul-marinho">Sup. de Processos</h3>
+                        <p class="text-gray-700 font-semibold">Daniela dos Santos</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desafios e Ações -->
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-azul-marinho text-center mb-6">Nossos Desafios e Ações</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white rounded-2xl p-6 card-shadow">
+                        <h3 class="text-xl font-bold text-verde-agua mb-4">
+                            <i class="fas fa-tasks mr-2"></i>Padronização de Processos
+                        </h3>
+                        <p class="text-gray-700 mb-3">Para escalabilidade</p>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li><i class="fas fa-arrow-right text-verde-agua mr-2"></i>POPs centralizados no drive</li>
+                            <li><i class="fas fa-arrow-right text-verde-agua mr-2"></i>Procedimentos padronizados</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-6 card-shadow">
+                        <h3 class="text-xl font-bold text-azul-marinho mb-4">
+                            <i class="fas fa-bullhorn mr-2"></i>Comunicação Interna
+                        </h3>
+                        <p class="text-gray-700 mb-3">Endomarketing estruturado</p>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li><i class="fas fa-arrow-right text-azul-marinho mr-2"></i>Newsletter</li>
+                            <li><i class="fas fa-arrow-right text-azul-marinho mr-2"></i>Reunião semanal de cronograma</li>
+                            <li><i class="fas fa-arrow-right text-azul-marinho mr-2"></i>Diagnóstico FOFA com toda equipe</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-6 card-shadow">
+                        <h3 class="text-xl font-bold text-verde-agua mb-4">
+                            <i class="fas fa-handshake mr-2"></i>Trabalho em Equipe
+                        </h3>
+                        <p class="text-gray-700 mb-3">Fortalecimento da colaboração</p>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li><i class="fas fa-arrow-right text-verde-agua mr-2"></i>Reunião semanal de cronograma</li>
+                            <li><i class="fas fa-arrow-right text-verde-agua mr-2"></i>Remuneração estratégica</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-6 card-shadow">
+                        <h3 class="text-xl font-bold text-azul-marinho mb-4">
+                            <i class="fas fa-gem mr-2"></i>Mostrar Valor ao Cliente
+                        </h3>
+                        <p class="text-gray-700 mb-3">Demonstração tangível de resultados</p>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li><i class="fas fa-arrow-right text-azul-marinho mr-2"></i>Entrega via BI de gestão em gamma</li>
+                            <li><i class="fas fa-arrow-right text-azul-marinho mr-2"></i>Monitoramento de fechamento contábil</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-6 card-shadow">
+                        <h3 class="text-xl font-bold text-verde-agua mb-4">
+                            <i class="fas fa-clipboard-check mr-2"></i>Padronização de Entregas
+                        </h3>
+                        <p class="text-gray-700 mb-3">Qualidade consistente</p>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li><i class="fas fa-arrow-right text-verde-agua mr-2"></i>Classificação de clientes</li>
+                            <li><i class="fas fa-arrow-right text-verde-agua mr-2"></i>Definição de serviços por tipo</li>
+                            <li><i class="fas fa-arrow-right text-verde-agua mr-2"></i>Etiquetas no Zappy</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-6 card-shadow">
+                        <h3 class="text-xl font-bold text-azul-marinho mb-4">
+                            <i class="fas fa-heart mr-2"></i>Relacionamento com Cliente
+                        </h3>
+                        <p class="text-gray-700 mb-3">Comunicação proativa</p>
+                        <ul class="text-sm text-gray-600 space-y-1">
+                            <li><i class="fas fa-arrow-right text-azul-marinho mr-2"></i>Comunicados importantes</li>
+                            <li><i class="fas fa-arrow-right text-azul-marinho mr-2"></i>Avisos de datas críticas</li>
+                            <li><i class="fas fa-arrow-right text-azul-marinho mr-2"></i>Apresentação de novidades</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Diretrizes Operacionais -->
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-azul-marinho text-center mb-6">Diretrizes Operacionais Importantes</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white rounded-2xl p-6 card-shadow border-l-4 border-verde-agua">
+                        <h3 class="text-xl font-bold text-azul-marinho mb-4">
+                            <i class="fas fa-clock mr-2"></i>Horários de Atendimento
+                        </h3>
+                        <div class="space-y-2 text-gray-700">
+                            <p><strong>Segunda a Sexta:</strong> 08:00 às 12:00 e 13:48 às 18:00</p>
+                            <p><strong>Sábado:</strong> 08:00 às 11:00</p>
+                            <p class="text-sm text-gray-600 italic">*Atendimentos telefônicos ou via Zappy apenas nestes horários</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-6 card-shadow border-l-4 border-azul-marinho">
+                        <h3 class="text-xl font-bold text-azul-marinho mb-4">
+                            <i class="fas fa-plus-circle mr-2"></i>Serviços Extras
+                        </h3>
+                        <div class="space-y-2 text-gray-700">
+                            <p>Solicitar via <strong>Microsoft Teams</strong> aos supervisores de setor</p>
+                            <p class="text-sm text-verde-agua font-semibold">
+                                <i class="fas fa-info-circle mr-1"></i>
+                                Documento padrão será disponibilizado posteriormente
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-6 card-shadow border-l-4 border-verde-agua">
+                        <h3 class="text-xl font-bold text-azul-marinho mb-4">
+                            <i class="fas fa-user-clock mr-2"></i>Horas Extras
+                        </h3>
+                        <div class="space-y-2 text-gray-700">
+                            <p>Solicitar via <strong>Microsoft Teams</strong> aos supervisores de setor</p>
+                            <p class="text-sm text-verde-agua font-semibold">
+                                <i class="fas fa-info-circle mr-1"></i>
+                                Documento padrão será disponibilizado posteriormente
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-6 card-shadow border-l-4 border-azul-marinho">
+                        <h3 class="text-xl font-bold text-azul-marinho mb-4">
+                            <i class="fas fa-cogs mr-2"></i>Alterações de Processos
+                        </h3>
+                        <div class="space-y-2 text-gray-700">
+                            <p>Solicitar ao <strong>Supervisor de Processos</strong></p>
+                            <p class="text-sm text-red-600 font-semibold">
+                                <i class="fas fa-exclamation-triangle mr-1"></i>
+                                Vedada alteração direta sem aval dos supervisores
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="text-center py-8">
+                <div class="gradient-bg-primary rounded-2xl p-6 text-white">
+                    <h3 class="text-2xl font-bold mb-2">Juntos Construímos o Futuro</h3>
+                    <p class="opacity-90">Excelência, Inovação e Compromisso com nossos clientes</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
